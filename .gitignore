@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+bin/
+obj/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+.pytest_cache/
+
+# Test coverage
+coverage/
+
+# OS files
+.DS_Store
+
+# IDE / Editor
+*.user
+.vs/
